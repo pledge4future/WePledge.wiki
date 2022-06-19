@@ -1,6 +1,5 @@
 ## Welcome to the pledge4future wiki!
 
-- [Home](./home)
 - [Tech Stack](./tech_stack)
 - [Deployment](./deployment)
 - [Backend](./backend)
