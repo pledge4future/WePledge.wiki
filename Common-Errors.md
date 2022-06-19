@@ -1,5 +1,3 @@
-# Errors
-
 ## Debugging backend containers
 
 Before rebuilding all backend docker containers, do the following:
