@@ -1,5 +1,3 @@
-# Endpoints
-
 Authentication levels:
 
 - **public**: No authentication needed
