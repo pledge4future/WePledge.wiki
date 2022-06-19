@@ -4,5 +4,5 @@
 - [Backend](./backend)
 - [Frontend](./frontend)
 - [Database](./database)
-- [Development Practices](./development_practices)
+- [Development Practices](./Development-Practices)
 - [Our Team](./team)
