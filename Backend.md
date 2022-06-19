@@ -1,24 +1,13 @@
-# Backend documentation
 
-## Load submodules 
+The backend uses Python 3.9 and Django, Graphene and GraphQL. 
 
-After cloning the main repo, load the submodule co2calculator. 
+### Database 
 
-```
-git clone 
-cd WePledge
-git submodule update --init
-```
+The data is stored in a Postgres database which is managed using Django. 
 
-## Docker setup
+<img src="https://github.com/pledge4future/WePledge/blob/dev-backend/backend/assets/database_structure.png">
 
-Run docker compose to create the docker images and start the containers
-
-```
-docker compose up
-```
-
-### Trouble shooting 
+## Trouble shooting 
 
 #### Error: standard_init_linux.go:219: exec user process caused: no such file or directory
 
@@ -47,7 +36,6 @@ During development the verification token can be either printed in the console o
 `EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"`: Verification token printed in console
 `EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'`: Verification through sending email
 
-
 ## Documentation
 
 ### GraphQL API
@@ -61,14 +49,6 @@ During development the verification token can be either printed in the console o
 7.[Common errors](./graphql/errors.md)  
 
 It might also be useful to look at the [GraphQL API tests](../src/emissions/tests/test_authentication.py) to see how the requests work.
-
-
-### Django
-
-The database is managed using Django. 
-
-<img src="https://github.com/pledge4future/WePledge/blob/dev-backend/backend/assets/database_structure.png">
-
 
 #### Generate API documentation
 
