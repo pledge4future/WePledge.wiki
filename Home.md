@@ -1,12 +1,11 @@
-Welcome to the WePledge wiki!
+## Welcome to the pledge4future wiki!
 
-Listing things we need documentation for
+- [Home](./home)
+- [Tech Stack](./tech_stack)
+- [Deployment](./deployment)
+- [Backend](./backend)
+- [Frontend](./frontend)
+- [Database](./database)
+- [Development Practices](./development_practices)
+- [Our Team](./team)
 
-* Tech Stack
-* Deployment
-* Backend Architecture
-* Frontend Architecture
-* Database
-* Development Practices
-* Our Team
-*
