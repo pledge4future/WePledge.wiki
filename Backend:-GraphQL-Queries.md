@@ -1,5 +1,3 @@
-# GraphQL: Data requests
-
 CO2e emission data over time can be queried using the following endpoints, all of which require an **authenticated user** (i.e. valid token in header).
 
 - heatingAggregated
