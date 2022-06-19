@@ -1,5 +1,3 @@
-## API: Working group management
-
 After a user has registered they can/should join a working group, for which there are three scenarios:
 
 #### 1. The user's working group already exists in the app.
