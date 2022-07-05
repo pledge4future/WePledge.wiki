@@ -81,7 +81,7 @@ response = requests.post(
 
 **Request:**
 
-``` json
+``` graphql
 query ($level: String!) {
   heatingAggregated (level: $level) {
     date
@@ -93,7 +93,7 @@ query ($level: String!) {
 
 **Response:**
 
-```
+``` json
 {
   "data": {
     "heatingAggregated": [
@@ -118,7 +118,7 @@ query ($level: String!) {
 
 **Request:**
 
-``` json
+``` graphql
 query ($level: String!) {
     electricityAggregated (level: $level) {
       date
@@ -130,7 +130,7 @@ query ($level: String!) {
 
 **Response:**
 
-```
+``` json
 {
   "data": {
     "electricityAggregate": [
@@ -154,7 +154,7 @@ query ($level: String!) {
 
 **Request:**
 
-``` json
+``` graphql
 query ($level: String!) {
   commutingAggregated (level: $level) {
     date
@@ -166,7 +166,7 @@ query ($level: String!) {
 
 **Response:**
 
-```
+``` json
 {
   "data": {
     "commutingAggregated": [
@@ -189,7 +189,7 @@ query ($level: String!) {
 
 **Query:**
 
-```
+``` graphql
 query {
   commutingAggregated (level:"group", timeInterval:"month") {
     co2e
@@ -217,7 +217,7 @@ query {
 **Response:**
 
 
-```
+``` json
   "data": {
     "businesstripAggregated": [
       {
@@ -251,7 +251,7 @@ query {
 
 **Query:**
 
-```
+``` graphql
 query {
     businesstrips {
 	distance
@@ -263,7 +263,7 @@ query {
 
 **Response:**
 
-```
+``` json
 {
   "data": {
     "businesstrips": [
@@ -287,7 +287,7 @@ For example
 
 **Query**
 
-```
+``` graphql
 { __type(name: "HeatingFuelType") {
   enumValues {
     name
@@ -299,6 +299,6 @@ For example
 
 **Response**
 
-```
+``` json
 {'data': {'__type': {'enumValues': [{'name': 'GERMAN_ENERGY_MIX', 'description': 'German energy mix'}, {'name': 'SOLAR', 'description': 'Solar'}]}}}
 ```
