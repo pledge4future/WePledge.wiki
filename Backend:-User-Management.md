@@ -51,9 +51,7 @@ mutation {
   "data": {
     "register": {
       "success": true,
-      "errors": null,
-      "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Imxpc2Fsb3VAdW5pLWhkLmRlIiwiZXhwIjoxNjI4NDQyNjI3LCJvcmlnSWF0IjoxNjI4NDQyMzI3fQ.mDdrRTU_-VGNmpi62SnV6ccGJ8I2XJ9aU0GxipOTY6M",
-      "refreshToken": "d78a62678b0b993cce1022f8c808bdfd84a3195b"
+      "errors": null
     }
   }
 }
