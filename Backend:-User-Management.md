@@ -40,8 +40,6 @@ mutation {
   ) {
 	 success
     errors
-    token
-    refreshToken
   }
 }
 ```
