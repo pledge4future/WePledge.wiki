@@ -90,6 +90,7 @@ query = """
             field: "Natural Sciences"
             subfield: "Earth and related environmental sciences"
             nEmployees: 5
+            public: true
         }) {
             ok
             workinggroup {
