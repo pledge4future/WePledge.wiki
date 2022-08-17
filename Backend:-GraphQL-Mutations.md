@@ -20,7 +20,7 @@ mutation planTrip {
     }) {
         success
         message
-    		co2e
+    	co2e
       }
 }
 ```
