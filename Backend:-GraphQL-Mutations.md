@@ -6,7 +6,7 @@ After server is running open `localhost:8000/graphql` in the browser.
 
 ## Trip Planner
 
-### Request (no login required)
+### Query (no login required)
 
 ```graphql
 mutation planTrip {
@@ -55,10 +55,9 @@ Electricity data should be entered for each month.
 | Energy source | Dropdown field | Options: German energy mix, Solar | Default: German energy mix |
 
 
-
 ### Query:
 
-```
+```graphlq
 mutation createElectricity {
   createElectricity (input: {
     timestamp: "2020-12-01"
@@ -97,7 +96,7 @@ mutation createElectricity {
 
 ### Query:
 
-```
+```graphlq
 mutation createHeating{
   createHeating (input: {
     building: "348"
@@ -140,7 +139,7 @@ mutation createHeating{
 ### Query:
 
 
-```
+```graphlq
 mutation createBusinesstrip {
     createBusinesstrip (input: {
       timestamp: "2020-01-01"
@@ -178,7 +177,7 @@ mutation createBusinesstrip {
 
 ### Query
 
-```
+```graphlq
 mutation createCommuting {
   createCommuting (input: {
     transportationMode: "Car"
