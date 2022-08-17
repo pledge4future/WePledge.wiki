@@ -8,7 +8,7 @@ After server is running open `localhost:8000/graphql` in the browser.
 
 ### Request (no login required)
 
-```
+```graphql
 mutation planTrip {
     planTrip (input: {
       transportationMode: "Car"
@@ -27,6 +27,7 @@ mutation planTrip {
 
 ### Response 
 
+```json
 {
   "data": {
     "planTrip": {
@@ -36,6 +37,7 @@ mutation planTrip {
     }
   }
 }
+```
 
 
 ## Electricity
