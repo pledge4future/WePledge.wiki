@@ -4,6 +4,39 @@
 After server is running open `localhost:8000/graphql` in the browser.
 
 
+## Trip Planner
+
+### Request (no login required)
+
+```
+mutation planTrip {
+    planTrip (input: {
+      transportationMode: "Car"
+      distance: 200
+      size: "Medium"
+      fuelType: "Gasoline"
+      passengers: 1
+      roundtrip: false
+    }) {
+        success
+        message
+    		co2e
+      }
+}
+```
+
+### Response 
+
+{
+  "data": {
+    "planTrip": {
+      "success": true,
+      "message": "All good",
+      "co2e": 46.2
+    }
+  }
+}
+
 
 ## Electricity
 
