@@ -2,12 +2,13 @@ The backend uses Python 3.9 and Django, Graphene and GraphQL.
 
 ### GraphQL API
 
-1.[Endpoint overview](https://github.com/pledge4future/WePledge/wiki/Backend:-Endpoints)  
-2.[User management requests](https://github.com/pledge4future/WePledge/wiki/Backend:-User-Management)  
-3.[Working group management requests](https://github.com/pledge4future/WePledge/wiki/Backend:-Working-Group-Management)  
-4.[GraphQL Mutations](https://github.com/pledge4future/WePledge/wiki/Backend:-GraphQL-Mutations)  
-5.[GraphQL Queries](https://github.com/pledge4future/WePledge/wiki/Backend:-GraphQL-Queries)  
-6.[Trouble Shooting](https://github.com/pledge4future/WePledge/wiki/Backend:-Trouble-Shooting)  
+1. [Endpoint overview](https://github.com/pledge4future/WePledge/wiki/Backend:-Endpoints)  
+2. [User management requests](https://github.com/pledge4future/WePledge/wiki/Backend:-User-Management)  
+3. [Working group management requests](https://github.com/pledge4future/WePledge/wiki/Backend:-Working-Group-Management)  
+4. [GraphQL Mutations](https://github.com/pledge4future/WePledge/wiki/Backend:-GraphQL-Mutations)  
+5. [GraphQL Queries](https://github.com/pledge4future/WePledge/wiki/Backend:-GraphQL-Queries)  
+6. [Trouble Shooting](https://github.com/pledge4future/WePledge/wiki/Backend:-Trouble-Shooting)  
+7. [Test data](https://github.com/pledge4future/WePledge/wiki/Backend:-Test-data)
 
 For an **up-to-date documentation of the API** open the `./backend/docs/graphdoc/index.html` locally. It might also be useful to look at the [GraphQL API Tests](https://github.com/pledge4future/WePledge/tree/dev/backend/src/emissions/tests) to see how the requests work.
 
