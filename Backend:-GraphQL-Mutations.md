@@ -61,8 +61,10 @@ mutation planTrip {
 mutation planTrip {
     option1: planTrip (input: {
       transportationMode: "Car"
+      startAddress: "Tennenbacher Str. 4"
       startCity: "Freiburg"
       startCountry: "Germany"
+      destinationAddress: "Platz der Republik 1"
       destinationCity: "Berlin"
       destinationCountry: "Germany"
       roundtrip: false
@@ -73,8 +75,10 @@ mutation planTrip {
       }
     option2: planTrip (input: {
       transportationMode: "Train"
+      startAddress: "Tennenbacher Str. 4"
       startCity: "Freiburg"
-      startCountry: "Germany"
+      startCountry: "Germany"      
+      destinationAddress: "Platz der Republik 1"
       destinationCity: "Berlin"
       destinationCountry: "Germany"
       roundtrip: false
@@ -94,12 +98,12 @@ mutation planTrip {
     "option1": {
       "success": true,
       "message": "success",
-      "co2e": 174.38299549999996
+      "co2e": 173.04859799999997
     },
     "option2": {
       "success": true,
       "message": "success",
-      "co2e": 25.249857424800798
+      "co2e": 25.14421557850375
     }
   }
 }
