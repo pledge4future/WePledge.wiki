@@ -22,7 +22,6 @@ After server is running open `localhost:8000/graphql` in the browser.
 | Round trip | Check box | | Please check the box if the trip was a roundtrip. |
 
 
-
 ### Query (no login required)
 
 ```graphql
@@ -56,6 +55,55 @@ mutation planTrip {
 }
 ```
 
+### Query with several transportation modes
+
+```graphql
+mutation planTrip {
+    option1: planTrip (input: {
+      transportationMode: "Car"
+      startCity: "Freiburg"
+      startCountry: "Germany"
+      destinationCity: "Berlin"
+      destinationCountry: "Germany"
+      roundtrip: false
+    }) {
+      success
+      message
+      co2e
+      }
+    option2: planTrip (input: {
+      transportationMode: "Train"
+      startCity: "Freiburg"
+      startCountry: "Germany"
+      destinationCity: "Berlin"
+      destinationCountry: "Germany"
+      roundtrip: false
+    }) {
+      success
+      message
+      co2e
+    }
+}
+```
+
+#### Response
+
+```json
+{
+  "data": {
+    "option1": {
+      "success": true,
+      "message": "success",
+      "co2e": 174.38299549999996
+    },
+    "option2": {
+      "success": true,
+      "message": "success",
+      "co2e": 25.249857424800798
+    }
+  }
+}
+```
 
 
 ## Electricity
