@@ -300,5 +300,8 @@ For example
 **Response**
 
 ``` json
-{'data': {'__type': {'enumValues': [{'name': 'GERMAN_ENERGY_MIX', 'description': 'German energy mix'}, {'name': 'SOLAR', 'description': 'Solar'}]}}}
+{'data': 
+   {'__type': {'enumValues': 
+            [{'name': 'GERMAN_ENERGY_MIX', 'description': 'German energy mix'}, 
+             {'name': 'SOLAR', 'description': 'Solar'}]}}}
 ```
