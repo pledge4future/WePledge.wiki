@@ -48,6 +48,7 @@ query {
 ```
 query {
   researchfields {
+    id
     field
     subfield
   }
@@ -58,15 +59,10 @@ query {
 ### Set working group
 
 ```
-mutation ($name: String!, $institution: String!, $city: String!, $country: String!){
-  setWorkingGroup (input: {
-      name: $name
-      institution: $institution
-      city: $city
-      country: $country
-    }
-  ) {
-    ok
+mutation ($id: String!){
+    setWorkingGroup (input: {
+       id: $id
+    }) {
     user {
         username
       workingGroup {
@@ -82,15 +78,13 @@ mutation ($name: String!, $institution: String!, $city: String!, $country: Strin
 ```
 query = """
     mutation {
-        createWorkingGroup (input: {
-            name: "Hydrology"
-            institution: "Heidelberg University"
-            city: "Heidelberg"
-            country: "Germany"
-            field: "Natural Sciences"
-            subfield: "Earth and related environmental sciences"
-            nEmployees: 5
-            isPublic: true
+        mutation ($name: String!, $institution_id: Int!, $research_field_id: Int!, $nemployees: Int!, $is_public: Boolean!){
+            createWorkingGroup (input: {
+                name: $name
+                institutionId: $institution_id
+                researchFieldId: $research_field_id
+                nEmployees: $nemployees
+                isPublic: $is_public
         }) {
             ok
             workinggroup {
