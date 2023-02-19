@@ -17,7 +17,7 @@ If the user's working group does not exists yet, they can create it by providing
 
 ### List working groups
 
-```
+```graphql
 query {
   workinggroups {
     id
@@ -32,7 +32,7 @@ query {
 
 ### List institutions
 
-```
+```graphql
 query {
   institutions {
     id
@@ -45,7 +45,7 @@ query {
 
 ### List research fields
 
-```
+```graphql
 query {
   researchfields {
     id
@@ -58,7 +58,7 @@ query {
 
 ### Set working group
 
-```
+```graphql
 mutation ($id: String!){
     setWorkingGroup (input: {
        id: $id
@@ -75,8 +75,9 @@ mutation ($id: String!){
 
 ## Create Working group
 
-```
-query = """
+needs user token in header 
+
+```graphql
     mutation {
         mutation ($name: String!, $institution_id: Int!, $research_field_id: Int!, $nemployees: Int!, $is_public: Boolean!){
             createWorkingGroup (input: {
@@ -95,11 +96,28 @@ query = """
         }
         }
     }
-"""
-headers = {
-    "Content-Type": "application/json",
-    "Authorization": f"JWT {test_user_representative_token}",
-}
-response = requests.post(GRAPHQL_URL, json={"query": query}, headers=headers)
-
 ```
+
+
+## Request to join a working group
+
+needs user token in header 
+
+```graphql
+        mutation ($id: String!){
+          requestJoinWorkingGroup (input: {
+              workinggroupId: $id
+            }
+          ) {
+            success
+            joinRequest {
+              status
+              workingGroup {
+                id
+              }
+            }
+            }
+        }
+"""
+```
+
