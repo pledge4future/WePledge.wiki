@@ -112,6 +112,7 @@ mutation ($id: String!){
       success
       joinRequest {
         status
+        id
         workingGroup {
           id
         }
