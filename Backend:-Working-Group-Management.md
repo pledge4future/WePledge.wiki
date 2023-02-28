@@ -104,20 +104,41 @@ needs user token in header
 needs user token in header 
 
 ```graphql
-        mutation ($id: String!){
-          requestJoinWorkingGroup (input: {
-              workinggroupId: $id
-            }
-          ) {
-            success
-            joinRequest {
-              status
-              workingGroup {
-                id
+mutation ($id: String!){
+    requestJoinWorkingGroup (input: {
+        workinggroupId: $id
+      }
+    ) {
+      success
+      joinRequest {
+        status
+        workingGroup {
+          id
+        }
+      }
+    }
+  }
+
+```
+
+## Answer a request by other user to join a working group
+
+needs user token in header 
+
+``` graphql
+mutation ($requestId: String!, $approve: Boolean!){
+    answerJoinRequest (input: {
+         approve: $approve
+         requestId: $requestId
+       }
+       ) {
+         success
+         requestingUser {
+            workingGroup {
+               id
               }
             }
-            }
+          }
         }
-"""
 ```
 
